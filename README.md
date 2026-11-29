@@ -1,5 +1,9 @@
- <!-- PROFILE BANNER -->
-<img src="https://github.com/user-attachments/assets/8a53b93f-cbe5-4237-bc43-23ed3dec4623" width="100%" alt="Kalpesh Bondre GitHub Banner">
+<!-- PROFILE BANNER -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kalpeshbondre/kalpeshbondre/main/Neon%20Blue%20Developer%20Portfolio%20Banner.png"
+       width="100%"
+       alt="Kalpesh Bondre GitHub Banner">
+</p>
 
 <h1 align="center">Hi, I'm Kalpesh Bondre 👋</h1>
 
