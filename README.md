@@ -1,109 +1,163 @@
-<!-- PROFILE BANNER -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kalpeshbondre/kalpeshbondre/main/Neon%20Blue%20Developer%20Portfolio%20Banner.png"
-       width="100%"
-       alt="Kalpesh Bondre GitHub Banner">
-</p>
+# Hi, I'm Kalpesh Bondre 👋
 
-<h1 align="center">Hi, I'm Kalpesh Bondre 👋</h1>
+### Computer Science Engineering Graduate | Aspiring Software Developer
 
-<h3 align="center">Aspiring Software Developer | Computer Science Engineering Graduate</h3>
+I am a Computer Science Engineering graduate with an interest in programming, problem-solving and software development.
 
-<p align="center">
-  Passionate about programming, problem-solving, understanding software internals and developing practical applications.
-</p>
+My technical learning spans programming languages, computer science fundamentals, software engineering, backend development, system programming, data science and artificial intelligence.
+
+I enjoy understanding how technologies work internally, developing practical applications, solving programming problems and continuously expanding my technical knowledge.
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a Computer Science Engineering graduate with an interest in software development, backend engineering and system programming.
-
-I enjoy understanding programming concepts, strengthening logical thinking and exploring how software systems work internally.
-
-My technical journey includes programming fundamentals, object-oriented programming, data structures, backend development and Python programming.
-
 - 🎓 Computer Science Engineering Graduate (2026).
 - 💻 Interested in Software Development and Backend Engineering.
-- 🧠 Practising Logic Building and Problem Solving.
-- ☕ Learning Java, Spring Boot and Python.
-- 🗄️ Exploring MongoDB and SQL.
-- 🔧 Interested in System Programming and Operating Systems.
-- 🚀 Focused on developing practical applications and improving technical skills.
+- 🧠 Focused on Logic Building, Problem-Solving and Data Structures.
+- ☕ Knowledge of C, C++, Java and Python.
+- 🌐 Learning and working with Full Stack Development technologies.
+- 🗄️ Exploring database concepts and database-driven applications.
+- 🤖 Interested in Python Automation, Machine Learning and Generative AI.
+- 📚 Believe in continuous learning and practical implementation.
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
-
 - C
 - C++
 - Java
 - Python
-
-### Backend Development
-
-- Core Java
-- Spring Boot
-- REST APIs
-
-### Databases
-
-- MongoDB
+- JavaScript
 - SQL
 
-### Core Computer Science
+### Web Technologies
+- HTML
+- CSS
+- JavaScript
+- REST APIs
 
-- Object-Oriented Programming
-- Data Structures and Algorithms
-- Operating Systems
-- Computer Networks
-- Database Management Systems
-- Computer Fundamentals
+### Frameworks and Libraries
+- Spring Boot
+- Spring Data JPA
+- Spring Data MongoDB
+- Hibernate
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- PyTorch
+- Streamlit
+- Hugging Face Transformers
+
+### Databases
+- MySQL
+- MongoDB
 
 ### Development Tools
-
 - Git
 - GitHub
 - Visual Studio Code
 - IntelliJ IDEA
 - Maven
+- Postman
+- Jupyter Notebook
 
 ---
 
-## 💡 Technical Domains
+## 📚 Core Computer Science Knowledge
 
 - Programming Fundamentals
-- Logic Building and Problem Solving
-- Object-Oriented Programming
+- Object-Oriented Programming (OOP)
 - Data Structures and Algorithms
-- Backend Development
+- Logic Building and Problem-Solving
+- Database Management Systems (DBMS)
+- Operating Systems
+- Computer Networks
+- Computer Fundamentals
+- Computer Architecture
 - System Programming
-- Database Management
+- Software Development Practices
+
+---
+
+## 💻 Technical Domains
+
+### Software Development
+- C Programming
+- Advanced C Programming
+- C++ Programming
+- Advanced C++ Programming
+- Core Java
 - Python Programming
+- Object-Oriented Design
+- Problem-Solving
+
+### Backend and Full Stack Development
+- Java Backend Development
+- Spring Boot
+- REST API Development
+- Spring Data JPA
+- Spring Data MongoDB
+- Hibernate
+- Database Integration
+- Full Stack Development Fundamentals
+
+### System Programming
+- Operating System Concepts
+- File Handling
+- Process Management
+- Multithreading
+- Socket Programming
+- System-Level Programming
+
+### Python, Automation and Data Science
+- Advanced Python Programming
+- Python Automation
+- Data Analysis
+- Data Science
+- NumPy
+- Pandas
+- Data Visualization
+- Matplotlib
+
+### Artificial Intelligence and Machine Learning
+- Machine Learning
+- Deep Learning
+- PyTorch
+- Scikit-learn
+- Natural Language Processing
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Generative AI
+- Hugging Face Transformers
 
 ---
 
 ## 🚀 Projects
 
 ### 1. Edutrack
+**Technologies:** Java, Spring Boot, MongoDB
 
-- **Technologies:** Java, Spring Boot, MongoDB.
-- **Domain:** Backend Development.
-- **Focus:** Developing a backend application using Java-based technologies.
+- Backend application development.
+- REST API and database integration concepts.
+- Application development using Java and Spring Boot.
 
 ### 2. Concurrent FTP Server
+**Technologies:** C, Socket Programming, Multithreading
 
-- **Technologies:** C, Socket Programming, Multithreading.
-- **Domain:** System Programming and Networking.
-- **Focus:** Concurrent client-server communication.
+- Client-server communication.
+- Socket programming concepts.
+- Concurrent client handling using multithreading.
 
-### 3. CVFS
+### 3. CVFS – Custom Virtual File System
+**Technology:** C
 
-- **Technology:** C.
-- **Domain:** Operating Systems and System Programming.
-- **Focus:** Virtual File System concepts.
+- Virtual file system implementation.
+- File system concepts.
+- Operating system and system programming concepts.
 
 ---
 
@@ -111,59 +165,45 @@ My technical journey includes programming fundamentals, object-oriented programm
 
 | Repository | Description |
 |---|---|
-| [C Programming](https://github.com/kalpeshbondre/C_Programming) | C programming concepts and problem-solving |
-| [C++ Programming](https://github.com/kalpeshbondre/CPP_Programming) | C++ programming practice |
-| [Java Programming](https://github.com/kalpeshbondre/Java_Programming) | Java programming concepts |
-| [Data Structures](https://github.com/kalpeshbondre/Data_Structures) | Data structures implementations |
-| [Python Programming](https://github.com/kalpeshbondre/Python_Programming) | Python programming and practice |
+| [C Programming](https://github.com/kalpeshbondre/C_Programming) | C programming concepts, logic building and assignments |
+| [C++ Programming](https://github.com/kalpeshbondre/CPP_Programming) | C++ programming and object-oriented concepts |
+| [Java Programming](https://github.com/kalpeshbondre/Java_Programming) | Core Java programming and OOP concepts |
+| [Data Structures](https://github.com/kalpeshbondre/Data_Structures) | Data structures and programming practice |
+| [Python Programming](https://github.com/kalpeshbondre/Python_Programming) | Python concepts, assignments and programming practice |
 
 ---
 
-## 🌱 Currently Learning
+## 🎯 Areas of Interest
 
-- Advanced Python Programming
+- Software Development
+- Backend Engineering
+- Full Stack Development
 - Data Structures and Algorithms
-- Problem Solving and Logic Building
+- System Programming
+- Database Management
 - Python Automation
-- SQL and Database Concepts
-- Backend Development
+- Data Science and Analytics
+- Machine Learning
+- Deep Learning
+- Generative AI
 
 ---
 
-## 📊 GitHub Statistics
+## 🌱 Continuous Learning
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kalpeshbondre&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalpeshbondre&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Most Used Languages">
-</p>
+I believe that becoming a good developer requires more than learning programming syntax. It requires understanding concepts, developing logical thinking, writing maintainable code, debugging errors and building practical applications.
 
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kalpeshbondre&theme=tokyonight&hide_border=true" alt="GitHub Streak">
-</p>
+I continuously work on improving my programming skills, strengthening computer science fundamentals and applying my knowledge through hands-on practice.
 
 ---
 
 ## 🤝 Connect With Me
 
-<p>
-  <a href="https://www.linkedin.com/in/kalpesh-bondre-215940253/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/kalpeshbondre">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
+- **GitHub:** [kalpeshbondre](https://github.com/kalpeshbondre)
+- **LinkedIn:** [Kalpesh Bondre](https://www.linkedin.com/in/kalpesh-bondre-215940253/)
 
 ---
 
-## 🎯 Career Objective
+### 💡 My Goal
 
-To become a skilled Software Developer by building strong programming fundamentals, improving problem-solving abilities, understanding software systems and developing reliable applications.
-
-<p align="center">
-  <b>Keep Learning | Keep Coding | Keep Building</b>
-</p>
+To become a skilled software developer with strong programming fundamentals, problem-solving abilities and the ability to design, develop and maintain practical software applications.
