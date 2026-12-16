@@ -61,9 +61,9 @@
 - Data Structures and Algorithms
 - Java Backend Development
 - Spring Boot
-- Logic Building
+- Python Programming and Automation
 - Database Management
-- Problem Solving
+- Logic Building and Problem Solving
 
 ---
 
@@ -84,7 +84,19 @@
 
 ---
 
-
 ## 🎯 Career Goal
 
-To become a skilled Software Developer by strengthening my programming fundamentals, mastering backend technologies, and building
+To become a skilled Software Developer by strengthening my programming fundamentals, improving problem-solving abilities, learning backend technologies, and building reliable, practical applications.
+
+---
+
+## 🤝 Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/kalpesh-bondre-215940253/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/kalpeshbondre">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
