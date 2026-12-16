@@ -23,18 +23,18 @@ Passionate about software internals, problem-solving, and building practical app
 
 ### 🚀 Featured Projects
 
-* **[Edutrack](https://github.com)** — Backend application built with Java, Spring Boot, and MongoDB featuring REST APIs and CRUD database operations [0.1.37].
-* **[Concurrent FTP Server](https://github.com)** — Multi-client file transfer system developed in C using socket programming and multithreading [0.1.37].
-* **[Custom Virtual File System (CVFS)](https://github.com)** — Linux-inspired in-memory file system built in C demonstrating OS file-handling internals [0.1.37].
+* **[Edutrack](https://github.com)** — Backend application built with Java, Spring Boot, and MongoDB featuring REST APIs and CRUD database operations.
+* **[Concurrent FTP Server](https://github.com)** — Multi-client file transfer system developed in C using socket programming and multithreading.
+* **[Custom Virtual File System (CVFS)](https://github.com)** — Linux-inspired in-memory file system built in C demonstrating OS file-handling internals.
 
 ---
 
 ### 📂 Practice Repositories
 
-* **[Data_Structures](https://github.com)** — Custom implementations of linked lists, stacks, queues, trees, and sorting algorithms [0.1.37].
-* **[Java_Programming](https://github.com)** — Core Java, OOP principles, collections, and exception handling [0.1.37].
-* **[CPP_Programming](https://github.com)** — C++ fundamentals, object-oriented design, templates, and STL [0.1.37].
-* **[C_Programming](https://github.com)** — Low-level C programming, pointers, dynamic memory, and logic building [0.1.37].
+* **[Data_Structures](https://github.com)** — Custom implementations of linked lists, stacks, queues, trees, and sorting algorithms.
+* **[Java_Programming](https://github.com)** — Core Java, OOP principles, collections, and exception handling.
+* **[CPP_Programming](https://github.com)** — C++ fundamentals, object-oriented design, templates, and STL.
+* **[C_Programming](https://github.com)** — Low-level C programming, pointers, dynamic memory, and logic building.
 
 ---
 
