@@ -8,55 +8,67 @@ Passionate about software development, problem-solving, and building practical a
 
 ## 💻 Skills & Technologies
 
-**Programming Languages**
+### Programming Languages
 
-![C](https://img.shields.io/badge/C-E8F1FF?style=for-the-badge&logo=c&logoColor=3776AB)
-![C++](https://img.shields.io/badge/C%2B%2B-E8F1FF?style=for-the-badge&logo=cplusplus&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-FFF0E6?style=for-the-badge&logo=openjdk&logoColor=E76F00)
-![Python](https://img.shields.io/badge/Python-EAF4FF?style=for-the-badge&logo=python&logoColor=3776AB)
-![SQL](https://img.shields.io/badge/SQL-E8F5FF?style=for-the-badge&logo=mysql&logoColor=2471A3)
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/C-3776AB?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-3776AB?style=for-the-badge\&logo=c\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-3776AB?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-3776AB?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-E76F00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQL-2471A3?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-2471A3?style=for-the-badge\&logo=mysql\&logoColor=white)" />
+\</p>
 
-**Backend Development & Frameworks**
+### Backend Development & Frameworks
 
-![Spring](https://img.shields.io/badge/Spring-EAF7EC?style=for-the-badge&logo=spring&logoColor=37945A)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-EAF7EC?style=for-the-badge&logo=springboot&logoColor=37945A)
-![Maven](https://img.shields.io/badge/Maven-FCEDEA?style=for-the-badge&logo=apachemaven&logoColor=C0392B)
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Spring-37945A?style=for-the-badge&logo=spring&logoColor=white](https://img.shields.io/badge/Spring-37945A?style=for-the-badge\&logo=spring\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Spring_Boot-37945A?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-37945A?style=for-the-badge\&logo=springboot\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Maven-C0392B?style=for-the-badge&logo=apachemaven&logoColor=white](https://img.shields.io/badge/Maven-C0392B?style=for-the-badge\&logo=apachemaven\&logoColor=white)" />
+\</p>
 
-**Databases**
+### Databases
 
-![MySQL](https://img.shields.io/badge/MySQL-E8F5FF?style=for-the-badge&logo=mysql&logoColor=2471A3)
-![MongoDB](https://img.shields.io/badge/MongoDB-ECF8EF?style=for-the-badge&logo=mongodb&logoColor=299D55)
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-2471A3?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-2471A3?style=for-the-badge\&logo=mysql\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-299D55?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-299D55?style=for-the-badge\&logo=mongodb\&logoColor=white)" />
+\</p>
 
-**Core Computer Science**
+### Core Computer Science
 
-![DSA](https://img.shields.io/badge/DSA-F0EBFF?style=for-the-badge)
-![OOP](https://img.shields.io/badge/OOP-EAF2FF?style=for-the-badge)
-![Operating Systems](https://img.shields.io/badge/Operating_Systems-F1F0FF?style=for-the-badge)
-![DBMS](https://img.shields.io/badge/DBMS-E8F7F5?style=for-the-badge)
-![Computer Networks](https://img.shields.io/badge/Computer_Networks-E8F3FF?style=for-the-badge)
-![Socket Programming](https://img.shields.io/badge/Socket_Programming-F2EDFF?style=for-the-badge)
-![Multithreading](https://img.shields.io/badge/Multithreading-FFF0E9?style=for-the-badge)
-![Memory Management](https://img.shields.io/badge/Memory_Management-F1F3F5?style=for-the-badge)
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Data_Structures\_%26_Algorithms-7952B3?style=for-the-badge](https://img.shields.io/badge/Data_Structures_%26_Algorithms-7952B3?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/OOP-2878B5?style=for-the-badge](https://img.shields.io/badge/OOP-2878B5?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Operating_Systems-5965A8?style=for-the-badge](https://img.shields.io/badge/Operating_Systems-5965A8?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/DBMS-159A91?style=for-the-badge](https://img.shields.io/badge/DBMS-159A91?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Computer_Networks-3182CE?style=for-the-badge](https://img.shields.io/badge/Computer_Networks-3182CE?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Socket_Programming-7952B3?style=for-the-badge](https://img.shields.io/badge/Socket_Programming-7952B3?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Multithreading-D97745?style=for-the-badge](https://img.shields.io/badge/Multithreading-D97745?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Memory_Management-64748B?style=for-the-badge](https://img.shields.io/badge/Memory_Management-64748B?style=for-the-badge)" />
+\</p>
 
-**Development Tools & Platforms**
+### Development Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-FFF0EB?style=for-the-badge&logo=git&logoColor=E65C2F)
-![GitHub](https://img.shields.io/badge/GitHub-F1F1F1?style=for-the-badge&logo=github&logoColor=24292F)
-![VS Code](https://img.shields.io/badge/VS_Code-E8F4FF?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Linux](https://img.shields.io/badge/Linux-FFF8E5?style=for-the-badge&logo=linux&logoColor=BA8B00)
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Git-E65C2F?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-E65C2F?style=for-the-badge\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Linux-B58B00?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/Linux-B58B00?style=for-the-badge\&logo=linux\&logoColor=white)" />
+\</p>
 
 ---
 
 ## 🚀 Currently Exploring
 
-![Software Engineering](https://img.shields.io/badge/Software_Engineering-EAF0FF?style=for-the-badge)
-![Backend Development](https://img.shields.io/badge/Backend_Development-E8F3FF?style=for-the-badge)
-![Python Automation](https://img.shields.io/badge/Python_Automation-EAF4FF?style=for-the-badge&logo=python&logoColor=3776AB)
-![Data Science](https://img.shields.io/badge/Data_Science-E7F7F1?style=for-the-badge)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-F0EBFF?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FFF4E5?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-F8ECFF?style=for-the-badge)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-EAF0F8?style=for-the-badge)
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Software_Engineering-64748B?style=for-the-badge](https://img.shields.io/badge/Software_Engineering-64748B?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Backend_Development-3776AB?style=for-the-badge](https://img.shields.io/badge/Backend_Development-3776AB?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Python_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python_Automation-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Data_Science-159A91?style=for-the-badge](https://img.shields.io/badge/Data_Science-159A91?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Artificial_Intelligence-7952B3?style=for-the-badge](https://img.shields.io/badge/Artificial_Intelligence-7952B3?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-D97706?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-D97706?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-9333A6?style=for-the-badge](https://img.shields.io/badge/Generative_AI-9333A6?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Agentic_AI-475569?style=for-the-badge](https://img.shields.io/badge/Agentic_AI-475569?style=for-the-badge)" />
+\</p>
 
 ---
 
@@ -70,9 +82,7 @@ My repositories include programming exercises, assignments, and software develop
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-F1F1F1?style=for-the-badge&logo=github&logoColor=24292F)](https://github.com/kalpeshbondre)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-E8F3FF?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/kalpesh-bondre-215940253/)
-[![Email](https://img.shields.io/badge/Email-FFF0EB?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:kalpeshbondre657@gmail.com)
+\<p align="left">   \<a href="[https://github.com/kalpeshbondre](https://github.com/kalpeshbondre)">     \<img src="[https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/kalpesh-bondre-215940253/](https://www.linkedin.com/in/kalpesh-bondre-215940253/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:kalpeshbondre657\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
 ---
 
