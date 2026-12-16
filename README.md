@@ -1,80 +1,73 @@
 
-# Hi, I'm Kalpesh Bondre 👋
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#64748b" flood-opacity=".16"/>
+    </filter>
+    <style>
+      .heading { font: 600 17px Arial, sans-serif; fill: currentColor; }
+      .tag { font: 13px Arial, sans-serif; fill: currentColor; }
+      .card { fill: none; stroke: #94a3b8; stroke-opacity: .42; }
+      .pill { fill: #94a3b8; fill-opacity: .10; stroke: #94a3b8; stroke-opacity: .30; }
+    </style>
+  </defs>
 
-### Computer Science Engineering Graduate | Aspiring Software Developer
+  <g filter="url(#shadow)">
+    <rect x="10" y="10" width="880" height="450" rx="18" class="card" stroke-width="1.2"/>
+  </g>
 
-Passionate about software development, problem-solving, and building practical applications. I enjoy exploring programming concepts, understanding software internals, and developing efficient solutions through hands-on coding and continuous learning.
+  <g>
+    <rect x="28" y="25" width="844" height="76" rx="12" class="card"/>
+    <text x="48" y="53" class="heading">Programming Languages</text>
+    <g class="tag">
+      <rect x="48" y="65" width="70" height="25" rx="7" class="pill"/><text x="83" y="82" text-anchor="middle">C</text>
+      <rect x="128" y="65" width="85" height="25" rx="7" class="pill"/><text x="170" y="82" text-anchor="middle">C++</text>
+      <rect x="223" y="65" width="85" height="25" rx="7" class="pill"/><text x="265" y="82" text-anchor="middle">Java</text>
+      <rect x="318" y="65" width="85" height="25" rx="7" class="pill"/><text x="360" y="82" text-anchor="middle">Python</text>
+      <rect x="413" y="65" width="85" height="25" rx="7" class="pill"/><text x="455" y="82" text-anchor="middle">SQL</text>
+    </g>
+  </g>
 
----
+  <g>
+    <rect x="28" y="113" width="844" height="76" rx="12" class="card"/>
+    <text x="48" y="141" class="heading">Backend Development &amp; Frameworks</text>
+    <g class="tag">
+      <rect x="48" y="153" width="100" height="25" rx="7" class="pill"/><text x="98" y="170" text-anchor="middle">Spring</text>
+      <rect x="158" y="153" width="125" height="25" rx="7" class="pill"/><text x="220" y="170" text-anchor="middle">Spring Boot</text>
+      <rect x="293" y="153" width="100" height="25" rx="7" class="pill"/><text x="343" y="170" text-anchor="middle">Maven</text>
+    </g>
+  </g>
 
-## 💻 Skills & Technologies
+  <g>
+    <rect x="28" y="201" width="844" height="76" rx="12" class="card"/>
+    <text x="48" y="229" class="heading">Databases</text>
+    <g class="tag">
+      <rect x="48" y="241" width="100" height="25" rx="7" class="pill"/><text x="98" y="258" text-anchor="middle">MySQL</text>
+      <rect x="158" y="241" width="110" height="25" rx="7" class="pill"/><text x="213" y="258" text-anchor="middle">MongoDB</text>
+    </g>
+  </g>
 
-**Programming Languages**
+  <g>
+    <rect x="28" y="289" width="844" height="76" rx="12" class="card"/>
+    <text x="48" y="317" class="heading">Core Computer Science</text>
+    <g class="tag">
+      <rect x="48" y="329" width="190" height="25" rx="7" class="pill"/><text x="143" y="346" text-anchor="middle">Data Structures &amp; Algorithms</text>
+      <rect x="248" y="329" width="55" height="25" rx="7" class="pill"/><text x="275" y="346" text-anchor="middle">OOP</text>
+      <rect x="313" y="329" width="115" height="25" rx="7" class="pill"/><text x="370" y="346" text-anchor="middle">Operating Systems</text>
+      <rect x="438" y="329" width="65" height="25" rx="7" class="pill"/><text x="470" y="346" text-anchor="middle">DBMS</text>
+      <rect x="513" y="329" width="125" height="25" rx="7" class="pill"/><text x="575" y="346" text-anchor="middle">Computer Networks</text>
+      <rect x="648" y="329" width="125" height="25" rx="7" class="pill"/><text x="710" y="346" text-anchor="middle">Multithreading</text>
+    </g>
+  </g>
 
-![C](https://img.shields.io/badge/C-E8F1FF?style=flat&logo=c&logoColor=3776AB)
-![C++](https://img.shields.io/badge/C%2B%2B-E8F1FF?style=flat&logo=cplusplus&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-FFF0E6?style=flat&logo=openjdk&logoColor=E76F00)
-![Python](https://img.shields.io/badge/Python-EAF4FF?style=flat&logo=python&logoColor=3776AB)
-![SQL](https://img.shields.io/badge/SQL-E8F5FF?style=flat&logo=mysql&logoColor=2471A3)
-
-**Backend Development & Frameworks**
-
-![Spring](https://img.shields.io/badge/Spring-EAF7EC?style=flat&logo=spring&logoColor=37945A)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-EAF7EC?style=flat&logo=springboot&logoColor=37945A)
-![Maven](https://img.shields.io/badge/Maven-FCEDEA?style=flat&logo=apachemaven&logoColor=C0392B)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-E8F5FF?style=flat&logo=mysql&logoColor=2471A3)
-![MongoDB](https://img.shields.io/badge/MongoDB-ECF8EF?style=flat&logo=mongodb&logoColor=299D55)
-
-**Core Computer Science**
-
-![DSA](https://img.shields.io/badge/DSA-F0EBFF?style=flat)
-![OOP](https://img.shields.io/badge/OOP-EAF2FF?style=flat)
-![Operating Systems](https://img.shields.io/badge/Operating_Systems-F1F0FF?style=flat)
-![DBMS](https://img.shields.io/badge/DBMS-E8F7F5?style=flat)
-![Computer Networks](https://img.shields.io/badge/Computer_Networks-E8F3FF?style=flat)
-![Socket Programming](https://img.shields.io/badge/Socket_Programming-F2EDFF?style=flat)
-![Multithreading](https://img.shields.io/badge/Multithreading-FFF0E9?style=flat)
-![Memory Management](https://img.shields.io/badge/Memory_Management-F1F3F5?style=flat)
-
-**Development Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-FFF0EB?style=flat&logo=git&logoColor=E65C2F)
-![GitHub](https://img.shields.io/badge/GitHub-F1F1F1?style=flat&logo=github&logoColor=24292F)
-![VS Code](https://img.shields.io/badge/VS_Code-E8F4FF?style=flat&logo=visualstudiocode&logoColor=007ACC)
-![Linux](https://img.shields.io/badge/Linux-FFF8E5?style=flat&logo=linux&logoColor=BA8B00)
-
----
-
-## 🚀 Currently Exploring
-
-![Software Engineering](https://img.shields.io/badge/Software_Engineering-EAF0FF?style=flat)
-![Backend Development](https://img.shields.io/badge/Backend_Development-E8F3FF?style=flat)
-![Python Automation](https://img.shields.io/badge/Python_Automation-EAF4FF?style=flat&logo=python&logoColor=3776AB)
-![Data Science](https://img.shields.io/badge/Data_Science-E7F7F1?style=flat)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-F0EBFF?style=flat)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FFF4E5?style=flat)
-![Generative AI](https://img.shields.io/badge/Generative_AI-F8ECFF?style=flat)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-EAF0F8?style=flat)
-
----
-
-## 📂 My Development Journey
-
-I use GitHub to document my programming journey, strengthen my technical fundamentals, and showcase practical implementations.
-
-My repositories include programming exercises, assignments, and software development projects.
-
----
-
-## 🤝 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/kalpeshbondre)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kalpesh-bondre-215940253/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kalpeshbondre657@gmail.com)
-
----
-
-*Learning continuously. Building consistently. Growing as a software developer.*
+  <g>
+    <rect x="28" y="377" width="844" height="65" rx="12" class="card"/>
+    <text x="48" y="405" class="heading">Development Tools &amp; Platforms</text>
+    <g class="tag">
+      <rect x="48" y="415" width="65" height="22" rx="7" class="pill"/><text x="80" y="430" text-anchor="middle">Git</text>
+      <rect x="123" y="415" width="85" height="22" rx="7" class="pill"/><text x="165" y="430" text-anchor="middle">GitHub</text>
+      <rect x="218" y="415" width="90" height="22" rx="7" class="pill"/><text x="263" y="430" text-anchor="middle">VS Code</text>
+      <rect x="318" y="415" width="75" height="22" rx="7" class="pill"/><text x="355" y="430" text-anchor="middle">Linux</text>
+    </g>
+  </g>
+</svg>
